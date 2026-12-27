@@ -1,0 +1,213 @@
+# Shard partition of X=2^49 census (k, and p-range where split); nice -n 10
+# k1; k2 p<=17/p>=19; k3 p<=17/p>=19; k4 p<=17,19,23,29,31,37,41,43,47,53,59,p>=61;
+# k5 p<=17,19,23,29,31,37,41,43,47,53,59,61,67,71,73,79,83,89,97,101,103,107,109,113,
+#    127,131,137,139,149,151,157,163,167,173,179,181,191,193,197,199,p>=211; k6; k>=7
+# Totals: cand=672279907 greedy_ok=523460592 rand_ok=148819308 exact_tested=7 exact_semi=0 weird_nonprim=0 terms=7 shard_cpu_s=1181.1
+## shard k1
+k=1 cand_k=201882 cand=201882 terms=0 elapsed=1.2s
+DONE X=562949953421312 cand=201882 greedy_ok=163334 rand_ok=38548 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=1.2s
+## shard k2_plo
+k=2 cand_k=69486260 cand=69486260 terms=5 elapsed=70.8s
+DONE X=562949953421312 cand=69486260 greedy_ok=52867027 rand_ok=16619228 exact_tested=5 exact_semi=0 weird_nonprim=0 terms=5 elapsed=70.8s
+## shard k2_phi
+k=2 cand_k=17910 cand=17910 terms=0 elapsed=0.0s
+DONE X=562949953421312 cand=17910 greedy_ok=11888 rand_ok=6022 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=0.0s
+## shard k3_plo
+k=3 cand_k=134677503 cand=134677503 terms=0 elapsed=176.2s
+DONE X=562949953421312 cand=134677503 greedy_ok=126305738 rand_ok=8371765 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=176.2s
+## shard k3_phi
+k=3 cand_k=137406419 cand=137406419 terms=0 elapsed=193.7s
+DONE X=562949953421312 cand=137406419 greedy_ok=109155808 rand_ok=28250611 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=193.7s
+## shard k4_plo
+k=4 cand_k=0 cand=0 terms=0 elapsed=0.9s
+DONE X=562949953421312 cand=0 greedy_ok=0 rand_ok=0 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=0.9s
+## shard k5_plo
+k=5 cand_k=0 cand=0 terms=0 elapsed=0.5s
+DONE X=562949953421312 cand=0 greedy_ok=0 rand_ok=0 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=0.5s
+## shard k6
+k=6 cand_k=0 cand=0 terms=0 elapsed=0.5s
+DONE X=562949953421312 cand=0 greedy_ok=0 rand_ok=0 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=0.5s
+## shard k7up
+k=7 cand_k=0 cand=0 terms=0 elapsed=0.4s
+k=8 cand_k=0 cand=0 terms=0 elapsed=0.6s
+k=9 cand_k=0 cand=0 terms=0 elapsed=0.7s
+k=10 cand_k=0 cand=0 terms=0 elapsed=0.8s
+k=11 cand_k=0 cand=0 terms=0 elapsed=0.8s
+k=12 cand_k=0 cand=0 terms=0 elapsed=0.8s
+k=13 cand_k=0 cand=0 terms=0 elapsed=0.8s
+k=14 cand_k=0 cand=0 terms=0 elapsed=0.8s
+k=15 cand_k=0 cand=0 terms=0 elapsed=0.8s
+k=16 cand_k=0 cand=0 terms=0 elapsed=0.8s
+k=17 cand_k=0 cand=0 terms=0 elapsed=0.8s
+k=18 cand_k=0 cand=0 terms=0 elapsed=0.8s
+k=19 cand_k=0 cand=0 terms=0 elapsed=0.8s
+k=20 cand_k=0 cand=0 terms=0 elapsed=0.8s
+k=21 cand_k=0 cand=0 terms=0 elapsed=0.8s
+k=22 cand_k=0 cand=0 terms=0 elapsed=0.8s
+k=23 cand_k=0 cand=0 terms=0 elapsed=0.8s
+k=24 cand_k=0 cand=0 terms=0 elapsed=0.8s
+k=25 cand_k=0 cand=0 terms=0 elapsed=0.8s
+k=26 cand_k=0 cand=0 terms=0 elapsed=0.8s
+k=27 cand_k=0 cand=0 terms=0 elapsed=0.8s
+k=28 cand_k=0 cand=0 terms=0 elapsed=0.8s
+k=29 cand_k=0 cand=0 terms=0 elapsed=0.8s
+k=30 cand_k=0 cand=0 terms=0 elapsed=0.8s
+k=31 cand_k=0 cand=0 terms=0 elapsed=0.8s
+k=32 cand_k=0 cand=0 terms=0 elapsed=0.8s
+k=33 cand_k=0 cand=0 terms=0 elapsed=0.8s
+k=34 cand_k=0 cand=0 terms=0 elapsed=0.8s
+k=35 cand_k=0 cand=0 terms=0 elapsed=0.8s
+DONE X=562949953421312 cand=0 greedy_ok=0 rand_ok=0 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=0.8s
+## shard k4_p19
+k=4 cand_k=0 cand=0 terms=0 elapsed=0.1s
+DONE X=562949953421312 cand=0 greedy_ok=0 rand_ok=0 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=0.1s
+## shard k4_p23
+k=4 cand_k=0 cand=0 terms=0 elapsed=0.0s
+DONE X=562949953421312 cand=0 greedy_ok=0 rand_ok=0 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=0.0s
+## shard k4_p29
+k=4 cand_k=0 cand=0 terms=0 elapsed=0.0s
+DONE X=562949953421312 cand=0 greedy_ok=0 rand_ok=0 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=0.0s
+## shard k4_p31
+k=4 cand_k=0 cand=0 terms=0 elapsed=0.0s
+DONE X=562949953421312 cand=0 greedy_ok=0 rand_ok=0 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=0.0s
+## shard k4_p37
+k=4 cand_k=32731002 cand=32731002 terms=0 elapsed=61.4s
+DONE X=562949953421312 cand=32731002 greedy_ok=28670181 rand_ok=4060821 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=61.4s
+## shard k4_p41
+k=4 cand_k=40873715 cand=40873715 terms=0 elapsed=77.8s
+DONE X=562949953421312 cand=40873715 greedy_ok=33176259 rand_ok=7697456 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=77.8s
+## shard k4_p43
+k=4 cand_k=38059116 cand=38059116 terms=1 elapsed=73.6s
+DONE X=562949953421312 cand=38059116 greedy_ok=29929758 rand_ok=8129357 exact_tested=1 exact_semi=0 weird_nonprim=0 terms=1 elapsed=73.6s
+## shard k4_p47
+k=4 cand_k=29162814 cand=29162814 terms=1 elapsed=57.0s
+DONE X=562949953421312 cand=29162814 greedy_ok=21798456 rand_ok=7364357 exact_tested=1 exact_semi=0 weird_nonprim=0 terms=1 elapsed=57.0s
+## shard k4_p53
+k=4 cand_k=24395903 cand=24395903 terms=0 elapsed=49.9s
+DONE X=562949953421312 cand=24395903 greedy_ok=17090326 rand_ok=7305577 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=49.9s
+## shard k4_p59
+k=4 cand_k=19244389 cand=19244389 terms=0 elapsed=38.5s
+DONE X=562949953421312 cand=19244389 greedy_ok=13378780 rand_ok=5865609 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=38.5s
+## shard k4_p61up
+k=4 cand_k=60194384 cand=60194384 terms=0 elapsed=123.1s
+DONE X=562949953421312 cand=60194384 greedy_ok=38660142 rand_ok=21534242 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=123.1s
+## shard k5_p19
+k=5 cand_k=0 cand=0 terms=0 elapsed=0.0s
+DONE X=562949953421312 cand=0 greedy_ok=0 rand_ok=0 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=0.0s
+## shard k5_p23
+k=5 cand_k=0 cand=0 terms=0 elapsed=0.0s
+DONE X=562949953421312 cand=0 greedy_ok=0 rand_ok=0 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=0.0s
+## shard k5_p29
+k=5 cand_k=0 cand=0 terms=0 elapsed=0.0s
+DONE X=562949953421312 cand=0 greedy_ok=0 rand_ok=0 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=0.0s
+## shard k5_p31
+k=5 cand_k=0 cand=0 terms=0 elapsed=0.0s
+DONE X=562949953421312 cand=0 greedy_ok=0 rand_ok=0 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=0.0s
+## shard k5_p37
+k=5 cand_k=0 cand=0 terms=0 elapsed=0.0s
+DONE X=562949953421312 cand=0 greedy_ok=0 rand_ok=0 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=0.0s
+## shard k5_p41
+k=5 cand_k=0 cand=0 terms=0 elapsed=0.0s
+DONE X=562949953421312 cand=0 greedy_ok=0 rand_ok=0 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=0.0s
+## shard k5_p43
+k=5 cand_k=0 cand=0 terms=0 elapsed=0.0s
+DONE X=562949953421312 cand=0 greedy_ok=0 rand_ok=0 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=0.0s
+## shard k5_p47
+k=5 cand_k=0 cand=0 terms=0 elapsed=0.0s
+DONE X=562949953421312 cand=0 greedy_ok=0 rand_ok=0 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=0.0s
+## shard k5_p53
+k=5 cand_k=0 cand=0 terms=0 elapsed=0.0s
+DONE X=562949953421312 cand=0 greedy_ok=0 rand_ok=0 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=0.0s
+## shard k5_p59
+k=5 cand_k=0 cand=0 terms=0 elapsed=0.0s
+DONE X=562949953421312 cand=0 greedy_ok=0 rand_ok=0 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=0.0s
+## shard k5_p61
+k=5 cand_k=0 cand=0 terms=0 elapsed=0.0s
+DONE X=562949953421312 cand=0 greedy_ok=0 rand_ok=0 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=0.0s
+## shard k5_p67
+k=5 cand_k=0 cand=0 terms=0 elapsed=0.0s
+DONE X=562949953421312 cand=0 greedy_ok=0 rand_ok=0 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=0.0s
+## shard k5_p71
+k=5 cand_k=0 cand=0 terms=0 elapsed=0.0s
+DONE X=562949953421312 cand=0 greedy_ok=0 rand_ok=0 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=0.0s
+## shard k5_p73
+k=5 cand_k=0 cand=0 terms=0 elapsed=0.0s
+DONE X=562949953421312 cand=0 greedy_ok=0 rand_ok=0 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=0.0s
+## shard k5_p79
+k=5 cand_k=0 cand=0 terms=0 elapsed=0.0s
+DONE X=562949953421312 cand=0 greedy_ok=0 rand_ok=0 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=0.0s
+## shard k5_p83
+k=5 cand_k=0 cand=0 terms=0 elapsed=0.0s
+DONE X=562949953421312 cand=0 greedy_ok=0 rand_ok=0 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=0.0s
+## shard k5_p89
+k=5 cand_k=66 cand=66 terms=0 elapsed=0.0s
+DONE X=562949953421312 cand=66 greedy_ok=51 rand_ok=15 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=0.0s
+## shard k5_p97
+k=5 cand_k=431972 cand=431972 terms=0 elapsed=1.2s
+DONE X=562949953421312 cand=431972 greedy_ok=311612 rand_ok=120360 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=1.2s
+## shard k5_p101
+k=5 cand_k=1147419 cand=1147419 terms=0 elapsed=3.7s
+DONE X=562949953421312 cand=1147419 greedy_ok=809640 rand_ok=337779 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=3.7s
+## shard k5_p103
+k=5 cand_k=1605940 cand=1605940 terms=0 elapsed=5.0s
+DONE X=562949953421312 cand=1605940 greedy_ok=1121317 rand_ok=484623 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=5.0s
+## shard k5_p107
+k=5 cand_k=2630898 cand=2630898 terms=0 elapsed=7.6s
+DONE X=562949953421312 cand=2630898 greedy_ok=1798861 rand_ok=832037 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=7.6s
+## shard k5_p109
+k=5 cand_k=3118820 cand=3118820 terms=0 elapsed=9.1s
+DONE X=562949953421312 cand=3118820 greedy_ok=2108215 rand_ok=1010605 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=9.1s
+## shard k5_p113
+k=5 cand_k=3936840 cand=3936840 terms=0 elapsed=11.7s
+DONE X=562949953421312 cand=3936840 greedy_ok=2615619 rand_ok=1321221 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=11.7s
+## shard k5_p127
+k=5 cand_k=5558604 cand=5558604 terms=0 elapsed=15.9s
+DONE X=562949953421312 cand=5558604 greedy_ok=3494786 rand_ok=2063818 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=15.9s
+## shard k5_p131
+k=5 cand_k=5752836 cand=5752836 terms=0 elapsed=17.3s
+DONE X=562949953421312 cand=5752836 greedy_ok=3600994 rand_ok=2151842 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=17.3s
+## shard k5_p137
+k=5 cand_k=5923336 cand=5923336 terms=0 elapsed=17.5s
+DONE X=562949953421312 cand=5923336 greedy_ok=3690665 rand_ok=2232671 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=17.5s
+## shard k5_p139
+k=5 cand_k=5969497 cand=5969497 terms=0 elapsed=17.5s
+DONE X=562949953421312 cand=5969497 greedy_ok=3711851 rand_ok=2257646 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=17.5s
+## shard k5_p149
+k=5 cand_k=6080113 cand=6080113 terms=0 elapsed=17.5s
+DONE X=562949953421312 cand=6080113 greedy_ok=3736204 rand_ok=2343909 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=17.5s
+## shard k5_p151
+k=5 cand_k=6053854 cand=6053854 terms=0 elapsed=17.3s
+DONE X=562949953421312 cand=6053854 greedy_ok=3699225 rand_ok=2354629 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=17.3s
+## shard k5_p157
+k=5 cand_k=5860230 cand=5860230 terms=0 elapsed=17.3s
+DONE X=562949953421312 cand=5860230 greedy_ok=3514262 rand_ok=2345968 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=17.3s
+## shard k5_p163
+k=5 cand_k=5409162 cand=5409162 terms=0 elapsed=16.3s
+DONE X=562949953421312 cand=5409162 greedy_ok=3191325 rand_ok=2217837 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=16.3s
+## shard k5_p167
+k=5 cand_k=4920093 cand=4920093 terms=0 elapsed=15.3s
+DONE X=562949953421312 cand=4920093 greedy_ok=2875815 rand_ok=2044278 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=15.3s
+## shard k5_p173
+k=5 cand_k=4256002 cand=4256002 terms=0 elapsed=13.0s
+DONE X=562949953421312 cand=4256002 greedy_ok=2449392 rand_ok=1806610 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=13.0s
+## shard k5_p179
+k=5 cand_k=3624112 cand=3624112 terms=0 elapsed=11.1s
+DONE X=562949953421312 cand=3624112 greedy_ok=2056988 rand_ok=1567124 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=11.1s
+## shard k5_p181
+k=5 cand_k=3224598 cand=3224598 terms=0 elapsed=9.4s
+DONE X=562949953421312 cand=3224598 greedy_ok=1838973 rand_ok=1385625 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=9.4s
+## shard k5_p191
+k=5 cand_k=2494774 cand=2494774 terms=0 elapsed=7.6s
+DONE X=562949953421312 cand=2494774 greedy_ok=1379248 rand_ok=1115526 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=7.6s
+## shard k5_p193
+k=5 cand_k=2129903 cand=2129903 terms=0 elapsed=6.5s
+DONE X=562949953421312 cand=2129903 greedy_ok=1181594 rand_ok=948309 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=6.5s
+## shard k5_p197
+k=5 cand_k=1703225 cand=1703225 terms=0 elapsed=5.1s
+DONE X=562949953421312 cand=1703225 greedy_ok=939263 rand_ok=763962 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=5.1s
+## shard k5_p199
+k=5 cand_k=1367599 cand=1367599 terms=0 elapsed=4.0s
+DONE X=562949953421312 cand=1367599 greedy_ok=758952 rand_ok=608647 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=4.0s
+## shard k5_p211up
+k=5 cand_k=2628717 cand=2628717 terms=0 elapsed=8.2s
+DONE X=562949953421312 cand=2628717 greedy_ok=1368043 rand_ok=1260674 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=8.2s
